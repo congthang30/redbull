@@ -1,0 +1,23 @@
+{
+  "imagePath": "/targets/redbull-250ml/redbull-250ml_luminance.jpg",
+  "metadata": null,
+  "name": "redbull-250ml",
+  "type": "PLANAR",
+  "properties": {
+    "left": 40,
+    "top": 0,
+    "width": 480,
+    "height": 640,
+    "isRotated": false,
+    "originalWidth": 560,
+    "originalHeight": 640
+  },
+  "resources": {
+    "originalImage": "redbull-250ml_original.jpg",
+    "croppedImage": "redbull-250ml_cropped.jpg",
+    "thumbnailImage": "redbull-250ml_thumbnail.jpg",
+    "luminanceImage": "redbull-250ml_luminance.jpg"
+  },
+  "created": 1796630378262,
+  "updated": 1796630378262
+}

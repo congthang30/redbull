@@ -1,0 +1,22 @@
+{
+  "name": "redbull-energy-awakening-webar",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node ./node_modules/vite/bin/vite.js --host",
+    "build": "node ./node_modules/typescript/bin/tsc --noEmit && node ./node_modules/vite/bin/vite.js build",
+    "preview": "node ./node_modules/vite/bin/vite.js preview --host"
+  },
+  "dependencies": {
+    "@8thwall/engine": "^0.1.0",
+    "@8thwall/engine-binary": "^1.0.0",
+    "three": "^0.155.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.155.0",
+    "@vitejs/plugin-basic-ssl": "^1.1.0",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11"
+  }
+}

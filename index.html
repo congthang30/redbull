@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#071232" />
+    <title>RED BULL ENERGY AWAKENING – WebAR</title>
+    <script src="/external/xr/xr.js" data-preload-chunks="slam" async crossorigin="anonymous"></script>
+  </head>
+  <body>
+    <canvas id="ar-canvas" aria-label="Red Bull WebAR Camera View"></canvas>
+
+    <!-- Start / Landing Overlay -->
+    <main id="start-screen" class="overlay-screen">
+      <div class="brand-card">
+        <div class="badge">KRATINGDAENG 250ML • WEBAR</div>
+        <h1 class="title">RED BULL<br /><span>ENERGY AWAKENING</span></h1>
+        <p class="subtitle">Point your camera at the Red Bull can</p>
+
+        <div class="permission-note">
+          Camera access is required to detect the Red Bull can in real time. Audio starts after you tap Start AR.
+        </div>
+
+        <button id="start-btn" class="primary-btn" type="button">START AR</button>
+        <p id="error-msg" class="error-msg hidden" role="alert"></p>
+      </div>
+    </main>
+
+    <!-- Minimal Active AR HUD -->
+    <header id="ar-hud" class="ar-hud hidden">
+      <div class="hud-top">
+        <div id="status-pill" class="status-pill">
+          <span class="status-dot"></span>
+          <span id="status-text">SEARCHING</span>
+        </div>
+
+        <div class="hud-actions">
+          <button id="zoom-btn" class="icon-btn hidden" type="button" aria-label="Toggle Zoom" title="1x / 2x Zoom">
+            1x
+          </button>
+          <button id="sound-btn" class="icon-btn" type="button" aria-label="Toggle Sound" title="Sound On/Off">
+            🔊
+          </button>
+          <button id="restart-btn" class="icon-btn" type="button" aria-label="Restart Animation" title="Restart">
+            ↻
+          </button>
+        </div>
+      </div>
+
+      <!-- Minimal scanning reticle & Phase 01 energy indicator -->
+      <div id="scan-guide" class="scan-guide">
+        <div class="reticle">
+          <span class="corner tl"></span>
+          <span class="corner tr"></span>
+          <span class="corner bl"></span>
+          <span class="corner br"></span>
+        </div>
+        <p id="guide-text" class="guide-text">Point your camera at the Red Bull can</p>
+      </div>
+
+      <div id="energy-indicator" class="energy-indicator hidden">
+        <div class="energy-ring">
+          <span id="energy-percent">0%</span>
+        </div>
+        <span class="energy-label">AWAKENING</span>
+      </div>
+    </header>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
