@@ -17,6 +17,10 @@ export default defineConfig({
     target: 'es2020',
     sourcemap: false,
     rollupOptions: {
+      input: {
+        main: 'index.html',
+        'ar-redbull': 'ar-redbull.html',
+      },
       output: {
         manualChunks: {
           three: ['three'],

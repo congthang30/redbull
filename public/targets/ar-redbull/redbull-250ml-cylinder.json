@@ -1,0 +1,31 @@
+{
+  "imagePath": "/targets/ar-redbull/redbull-250ml-cylinder_luminance.jpg",
+  "metadata": null,
+  "name": "redbull-250ml-cylinder",
+  "type": "CYLINDER",
+  "properties": {
+    "left": 40,
+    "top": 0,
+    "width": 480,
+    "height": 640,
+    "isRotated": false,
+    "originalWidth": 560,
+    "originalHeight": 640,
+    "cylinderCircumferenceTop": 207.35,
+    "cylinderCircumferenceBottom": 207.35,
+    "cylinderSideLength": 105,
+    "targetCircumferenceTop": 92,
+    "arcAngle": 160,
+    "coniness": 0,
+    "inputMode": "ADVANCED",
+    "unit": "mm"
+  },
+  "resources": {
+    "originalImage": "redbull-250ml-cylinder_original.jpg",
+    "croppedImage": "redbull-250ml-cylinder_cropped.jpg",
+    "thumbnailImage": "redbull-250ml-cylinder_thumbnail.jpg",
+    "luminanceImage": "redbull-250ml-cylinder_luminance.jpg"
+  },
+  "created": 1796633708819,
+  "updated": 1796633708819
+}
